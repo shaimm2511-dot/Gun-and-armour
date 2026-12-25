@@ -1,0 +1,9 @@
+{
+ "item.gunarmor.bullet": "Bullet",
+ "item.gunarmor.pistol": "Pistol",
+ "item.gunarmor.steel_helmet": "Steel Helmet",
+ "item.gunarmor.steel_chestplate": "Steel Chestplate",
+ "item.gunarmor.steel_leggings": "Steel Leggings",
+ "item.gunarmor.steel_boots": "Steel Boots",
+ "itemGroup.gunarmor": "Guns and Armour"
+}
